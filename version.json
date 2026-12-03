@@ -1,0 +1,453 @@
+{
+ "bau": "c560e484be-5b9682dc",
+ "commit": "c560e484be77048057085793ec4f2f65838ac534",
+ "geaendert": false,
+ "gebaut": "2026-12-03T07:31:44.664Z",
+ "pkg": "pkg-5273ffb9686b9045",
+ "pakete": {
+  "arme.bin": "arme.ed997cb8080dc9bd.bin",
+  "beine.bin": "beine.1d0bbc106e91baa1.bin",
+  "fels-innen.bin": "fels-innen.0cf58794bb7ca011.bin",
+  "figur.bin": "figur.f1ad7848bd51a5fb.bin",
+  "gegner-eiswurm.bin": "gegner-eiswurm.e292c6c2c708ec03.bin",
+  "gegner-klammerer.bin": "gegner-klammerer.f062c6a477a3aa3f.bin",
+  "gegner-koloss.bin": "gegner-koloss.139ff6109ac806e4.bin",
+  "gegner-kriecher.bin": "gegner-kriecher.cbfeca84b3e238f0.bin",
+  "gegner-lastdrohne-kiste.bin": "gegner-lastdrohne-kiste.69600c6ff7b9c369.bin",
+  "gegner-lastdrohne.bin": "gegner-lastdrohne.deedb35ea06a47a9.bin",
+  "gegner-lichtkoeder.bin": "gegner-lichtkoeder.dcd3a55680df2aff.bin",
+  "gegner-mensch.bin": "gegner-mensch.05d0047abe4f1828.bin",
+  "gegner-panzerassel.bin": "gegner-panzerassel.ccc2afd69c229ca6.bin",
+  "gegner-schwarm.bin": "gegner-schwarm.fc94ba0a5f9fcf59.bin",
+  "gegner-skorpion.bin": "gegner-skorpion.64c87465b78ab579.bin",
+  "gegner-soeldner-c.bin": "gegner-soeldner-c.dc8e03296f3078e4.bin",
+  "gegner-soeldner-f.bin": "gegner-soeldner-f.8eb9706841de4fca.bin",
+  "gegner-soeldner-g.bin": "gegner-soeldner-g.0af75e70d3502271.bin",
+  "gegner-soeldner-heli.bin": "gegner-soeldner-heli.07142dbed41974bb.bin",
+  "gegner-soeldner-helm.bin": "gegner-soeldner-helm.f41ab0c85cca2e83.bin",
+  "gegner-soeldner-m.bin": "gegner-soeldner-m.32d70ebe3430e7ea.bin",
+  "gegner-spinne.bin": "gegner-spinne.dc9e0704fedbce37.bin",
+  "gegner-springer-panzer.bin": "gegner-springer-panzer.1e85d5e24587dff5.bin",
+  "gegner-titan.bin": "gegner-titan.204e21e3632ba199.bin",
+  "gelaende.bin": "gelaende.c5372f4fc550b384.bin",
+  "hand.bin": "hand.5f05f65eb712fa27.bin",
+  "heli-innen.bin": "heli-innen.03807d38630a497c.bin",
+  "heli-moebel.2.bin": "heli-moebel.2.42540f46a1a452ed.bin",
+  "heli-moebel.bin": "heli-moebel.611e5e4e32b906a0.bin",
+  "heli.bin": "heli.f0db1d37ba5cbde2.bin",
+  "koerper.bin": "koerper.a55dd020a715f200.bin",
+  "modelle.txt": "modelle.14aca37d52b7368f.txt",
+  "musik/flug-2.wav": "musik/flug-2.9e5517a02dc6fd3a.wav",
+  "musik/flug-3.wav": "musik/flug-3.6dbedf29ef44505b.wav",
+  "musik/flug.wav": "musik/flug.ff93e93d756342aa.wav",
+  "musik/liste.txt": "musik/liste.6165b58fa9d7029f.txt",
+  "partner.bin": "partner.5103b30d52a9e05a.bin",
+  "platz-nord9.bin": "platz-nord9.02dd204c4c199b44.bin",
+  "post-posthalle-koerper.bin": "post-posthalle-koerper.b21bc4f2f81a0b0e.bin",
+  "post-postschalter-klappe.bin": "post-postschalter-klappe.6d90983b3d6ac623.bin",
+  "post-postschalter-koerper.bin": "post-postschalter-koerper.3d2800480c4e4f54.bin",
+  "post-postschalter-schieber.bin": "post-postschalter-schieber.18d916d59a5e6c70.bin",
+  "post-roehre-rueckhol-buechse.bin": "post-roehre-rueckhol-buechse.cabd80c890f5125e.bin",
+  "post-roehre-rueckhol-koerper.bin": "post-roehre-rueckhol-koerper.e07444bf9ca62b47.bin",
+  "post-roehre-rueckhol-luefter.bin": "post-roehre-rueckhol-luefter.83333669abf3bade.bin",
+  "post-roehre-rueckhol-luke.bin": "post-roehre-rueckhol-luke.4412127facba8d89.bin",
+  "post-roehre-rueckhol-taster.bin": "post-roehre-rueckhol-taster.3d28e8547a6343e1.bin",
+  "post-roehre-rueckhol-tuer.bin": "post-roehre-rueckhol-tuer.5993a7230097fe63.bin",
+  "post-roehre-versand-buechse.bin": "post-roehre-versand-buechse.9f0ae0afa28b2348.bin",
+  "post-roehre-versand-koerper.bin": "post-roehre-versand-koerper.6ffbba7b5109b8d7.bin",
+  "post-roehre-versand-luefter.bin": "post-roehre-versand-luefter.d7ffd8e466685f98.bin",
+  "post-roehre-versand-luke.bin": "post-roehre-versand-luke.61c7426be5713582.bin",
+  "post-roehre-versand-taster.bin": "post-roehre-versand-taster.c5c3db69a227fe03.bin",
+  "post-roehre-versand-tuer.bin": "post-roehre-versand-tuer.fadb093f182ffe41.bin",
+  "post-versteck-buechse.bin": "post-versteck-buechse.b7817c8d3a42ea5a.bin",
+  "post-versteck-fels-koerper.bin": "post-versteck-fels-koerper.5dddefb35071680c.bin",
+  "post-versteck-klappe.bin": "post-versteck-klappe.499d8187b2899f90.bin",
+  "post-versteck-koerper.bin": "post-versteck-koerper.bdec18084e33289b.bin",
+  "post-versteck-kopf.bin": "post-versteck-kopf.3254d1b5ff16d908.bin",
+  "post-versteck-schieber.bin": "post-versteck-schieber.f8cacb071f71ef60.bin",
+  "post-versteck-tuer.bin": "post-versteck-tuer.fd0df3cc6035ae5f.bin",
+  "post-versteck-ware.bin": "post-versteck-ware.7df51a41c53751a5.bin",
+  "waffe-ak47.bin": "waffe-ak47.6bbb272db2dfd320.bin",
+  "waffe-doppelflinte.bin": "waffe-doppelflinte.03bfc7b845fa12be.bin",
+  "waffe-granate.bin": "waffe-granate.5d5acacc20a1e496.bin",
+  "waffe-magnum.bin": "waffe-magnum.746cf92edb289317.bin",
+  "waffe-messer.bin": "waffe-messer.8636342bc635e933.bin",
+  "waffe-mp.bin": "waffe-mp.ab857286186d65ce.bin",
+  "waffe-pistole.bin": "waffe-pistole.657fa3cf60013eb8.bin",
+  "waffe-praezision.bin": "waffe-praezision.add463b71c6d15e8.bin",
+  "waffe-schrotflinte.bin": "waffe-schrotflinte.6894f2bf27613365.bin",
+  "waffe-sten.bin": "waffe-sten.feb7d0647f38ac7c.bin",
+  "waffe-sturmgewehr.bin": "waffe-sturmgewehr.9010349cf7bbd0b7.bin"
+ },
+ "statisch": true,
+ "dateien": {
+  ".htaccess": {
+   "sha256": "ea26559ab531f2d37e6f2131498da9954922c9473707a83e64bbba3ae35642be",
+   "groesse": 2544
+  },
+  "index.html": {
+   "sha256": "88775a7b28d41d05a8e206a0e7e1f7698fc75abbdc3adf802f0add8459be37cb",
+   "groesse": 19094
+  },
+  "nativ/.htaccess": {
+   "sha256": "3d0d6c409945eabfdbf091f176c17e1bff10169c8594fab39e99d2727449f2c7",
+   "groesse": 381
+  },
+  "nativ/dxc-LICENCE-MIT.fd532481d828e13a.txt": {
+   "sha256": "fd532481d828e13a0b13ccb598e02338a3617740675a862ee6bdc1541b68e93d",
+   "groesse": 1073
+  },
+  "nativ/dxc-LICENSE-LLVM.b2551288a0381a79.txt": {
+   "sha256": "b2551288a0381a79527d63c1590ae8bac98de4dafa1afd0702625d6e82524b85",
+   "groesse": 1936
+  },
+  "nativ/dxc-LICENSE-MS.e249948c6c7b0007.txt": {
+   "sha256": "e249948c6c7b0007e90638ad749d0e89c84634dcc8c28436a52b8b2dbce4a31e",
+   "groesse": 13005
+  },
+  "nativ/dxc-QUELLE.72e8b1a776a6c242.md": {
+   "sha256": "72e8b1a776a6c24253aa70e973b9105dce399cf6830a65eb0c453ddb25031439",
+   "groesse": 1689
+  },
+  "nativ/dxcompiler.0689e2fee0a1c9df.dll": {
+   "sha256": "0689e2fee0a1c9df8662a59680469f24e2a3ad7ce6bbbcc9284f7a83172bfc59",
+   "groesse": 22274872
+  },
+  "nativ/dxil.64be2368211d257a.dll": {
+   "sha256": "64be2368211d257a038a7d4ea6bb3e24c878eb8d588c7b8414fccf759b69c2ac",
+   "groesse": 1995584
+  },
+  "nativ/shootergame.2630c98c1450df4f.exe": {
+   "sha256": "2630c98c1450df4f5fd86bc07e4c5c811af55e59643a55e0e97f1d22bd4273d3",
+   "groesse": 28647424
+  },
+  "nativ/version.json": {
+   "sha256": "a1bfcb1a3969e2e7878b58073ecdbc91723395c37126cecb1a2eab6e6116aeb9",
+   "groesse": 30953
+  },
+  "nativ/voreinstellungen.0f3e7934e9195e3c.txt": {
+   "sha256": "0f3e7934e9195e3c9ecabd32c3913deb8dffa1ca17cd05a88bc756068b24ef41",
+   "groesse": 630
+  },
+  "pakete/.htaccess": {
+   "sha256": "3d0d6c409945eabfdbf091f176c17e1bff10169c8594fab39e99d2727449f2c7",
+   "groesse": 381
+  },
+  "pakete/arme.ed997cb8080dc9bd.bin": {
+   "sha256": "ed997cb8080dc9bd3d1a417fff8fddd5080fe08848c5f47639b2063d8d0afec3",
+   "groesse": 14706146
+  },
+  "pakete/beine.1d0bbc106e91baa1.bin": {
+   "sha256": "1d0bbc106e91baa1d264d6510c51ba1433ff47d3d39e3c0fed30f2d38fdb8f1d",
+   "groesse": 4119940
+  },
+  "pakete/fels-innen.0cf58794bb7ca011.bin": {
+   "sha256": "0cf58794bb7ca01197bd6558bb47ce396fdc4cde5cc6a84dca023d2991fb4e36",
+   "groesse": 4528371
+  },
+  "pakete/figur.f1ad7848bd51a5fb.bin": {
+   "sha256": "f1ad7848bd51a5fb41861fc5f108727d327fd1fc73375d2918e6aa34800a50f8",
+   "groesse": 487857
+  },
+  "pakete/gegner-eiswurm.e292c6c2c708ec03.bin": {
+   "sha256": "e292c6c2c708ec03af9796ac6fc16c19b98b538c3b5cbd4fdae1c1051d56a36c",
+   "groesse": 1421901
+  },
+  "pakete/gegner-klammerer.f062c6a477a3aa3f.bin": {
+   "sha256": "f062c6a477a3aa3f8a8ff8ef445c1dde16ca1150fc4b3295ae86ee76b016e145",
+   "groesse": 1737734
+  },
+  "pakete/gegner-koloss.139ff6109ac806e4.bin": {
+   "sha256": "139ff6109ac806e4a7251f48d81d4155c97a51c91925733700533c74d1c73196",
+   "groesse": 361846
+  },
+  "pakete/gegner-kriecher.cbfeca84b3e238f0.bin": {
+   "sha256": "cbfeca84b3e238f0b497064c7e7b43d21938a4ea58f062ae13fa7df087f7b5f2",
+   "groesse": 1978086
+  },
+  "pakete/gegner-lastdrohne-kiste.69600c6ff7b9c369.bin": {
+   "sha256": "69600c6ff7b9c36956cfb47ca9851805bd5f7bef5cbb07eb6667797f9149ec66",
+   "groesse": 1839158
+  },
+  "pakete/gegner-lastdrohne.deedb35ea06a47a9.bin": {
+   "sha256": "deedb35ea06a47a95495d2c11988d8f15a0b8c99578ba9d9f764a9d5a6551920",
+   "groesse": 1815415
+  },
+  "pakete/gegner-lichtkoeder.dcd3a55680df2aff.bin": {
+   "sha256": "dcd3a55680df2aff70898bf962463bb02515f124b78a8a52001ae84639fd3808",
+   "groesse": 972453
+  },
+  "pakete/gegner-mensch.05d0047abe4f1828.bin": {
+   "sha256": "05d0047abe4f1828c693bce68eb8f1b98eaa68572eda7686b588beda4a58c5ba",
+   "groesse": 1329986
+  },
+  "pakete/gegner-panzerassel.ccc2afd69c229ca6.bin": {
+   "sha256": "ccc2afd69c229ca64274866904ceea889859f22367696efb03e382bee2516367",
+   "groesse": 1686082
+  },
+  "pakete/gegner-schwarm.fc94ba0a5f9fcf59.bin": {
+   "sha256": "fc94ba0a5f9fcf594ec456a5a972fb59aa1dfea1c1bea9f713781e2ffae23057",
+   "groesse": 558540
+  },
+  "pakete/gegner-skorpion.64c87465b78ab579.bin": {
+   "sha256": "64c87465b78ab5798e9d24ee2b301ddbd999a165f734c99bcd6a92a38ad71df8",
+   "groesse": 1961845
+  },
+  "pakete/gegner-soeldner-c.dc8e03296f3078e4.bin": {
+   "sha256": "dc8e03296f3078e4dbab1c5540fa3c6ae78e779d73c2293e6c78658e08627b51",
+   "groesse": 2083253
+  },
+  "pakete/gegner-soeldner-f.8eb9706841de4fca.bin": {
+   "sha256": "8eb9706841de4fca0ece064515e035156923d1eac7ea49c7b123ffb4537f872b",
+   "groesse": 1826888
+  },
+  "pakete/gegner-soeldner-g.0af75e70d3502271.bin": {
+   "sha256": "0af75e70d35022718af2ea70c12dd7b4d0c0ac8bd379941722b8886f5790e3a0",
+   "groesse": 2023390
+  },
+  "pakete/gegner-soeldner-heli.07142dbed41974bb.bin": {
+   "sha256": "07142dbed41974bb82e63bc652caf561c6775cc1082c3a6a0bd88bfbbfe8f910",
+   "groesse": 1918219
+  },
+  "pakete/gegner-soeldner-helm.f41ab0c85cca2e83.bin": {
+   "sha256": "f41ab0c85cca2e83ddb3c160bb5628a04a0c4c4c5603f4adef99cfe3f6dd2d06",
+   "groesse": 1744614
+  },
+  "pakete/gegner-soeldner-m.32d70ebe3430e7ea.bin": {
+   "sha256": "32d70ebe3430e7eaa050bcf55e5e0f592e2f826b3412d44f0e97c56734d80b6b",
+   "groesse": 2049649
+  },
+  "pakete/gegner-spinne.dc9e0704fedbce37.bin": {
+   "sha256": "dc9e0704fedbce37a46ba12471c578387a56f865f2f5f0888146681b73ed8ffb",
+   "groesse": 1914316
+  },
+  "pakete/gegner-springer-panzer.1e85d5e24587dff5.bin": {
+   "sha256": "1e85d5e24587dff5183e14035322bad6bf0c2a51321a8cfe243593ac0ac22ef0",
+   "groesse": 1885650
+  },
+  "pakete/gegner-titan.204e21e3632ba199.bin": {
+   "sha256": "204e21e3632ba19984daabb9413fcb9c7e24260897eda4a2e7f623a537dc5eb5",
+   "groesse": 3228517
+  },
+  "pakete/gelaende.c5372f4fc550b384.bin": {
+   "sha256": "c5372f4fc550b3847b97cdc2f0835d8f6768013241aaa616290eb5b0c8650ad9",
+   "groesse": 37961479
+  },
+  "pakete/hand.5f05f65eb712fa27.bin": {
+   "sha256": "5f05f65eb712fa27bd26bf4edee4c791cdf2aeee712f30344f76a1af20f994ce",
+   "groesse": 16602230
+  },
+  "pakete/heli-innen.03807d38630a497c.bin": {
+   "sha256": "03807d38630a497c190fe948deffb51c2307965d763b57ba95fd63dc6fe7c2d3",
+   "groesse": 12974420
+  },
+  "pakete/heli-moebel.2.42540f46a1a452ed.bin": {
+   "sha256": "42540f46a1a452eda6a7a3fc0dd2ff2fbcaf1ec20aa1f20896963f592572d4a9",
+   "groesse": 16185613
+  },
+  "pakete/heli-moebel.611e5e4e32b906a0.bin": {
+   "sha256": "611e5e4e32b906a09796c95b27b348095cda3f766e6347b3a29168eb70fb5659",
+   "groesse": 94371840
+  },
+  "pakete/heli.f0db1d37ba5cbde2.bin": {
+   "sha256": "f0db1d37ba5cbde209951d5c259b8fd95748fc869c3af995ca73fcdc6e9b06ac",
+   "groesse": 2203688
+  },
+  "pakete/koerper.a55dd020a715f200.bin": {
+   "sha256": "a55dd020a715f2004a62d35ab7b79613c96170ee145b5e6ab4e96ee7fc7b7366",
+   "groesse": 3666626
+  },
+  "pakete/modelle.14aca37d52b7368f.txt": {
+   "sha256": "14aca37d52b7368fda845d81428ff65c0abf07bb2dbe6d642dcbc529093c45d8",
+   "groesse": 2884
+  },
+  "pakete/musik/flug-2.9e5517a02dc6fd3a.wav": {
+   "sha256": "9e5517a02dc6fd3a3ed709ceb5e8981b73a608866191d92754b276e4c402a9b9",
+   "groesse": 19402182
+  },
+  "pakete/musik/flug-3.6dbedf29ef44505b.wav": {
+   "sha256": "6dbedf29ef44505b8b8378a0a5e29b84fa9d0a59d80bcea9a51d2a23729fbc95",
+   "groesse": 19402182
+  },
+  "pakete/musik/flug.ff93e93d756342aa.wav": {
+   "sha256": "ff93e93d756342aaee408f30dbff550a34a478728e53ca26367354322becda89",
+   "groesse": 19402182
+  },
+  "pakete/musik/liste.6165b58fa9d7029f.txt": {
+   "sha256": "6165b58fa9d7029f71a30332b7822b9a5e26fca772a8f16c7d7efe693ea79a2f",
+   "groesse": 19
+  },
+  "pakete/partner.5103b30d52a9e05a.bin": {
+   "sha256": "5103b30d52a9e05a52536eeb3ff3a71e34a827327b029129243ff6e4d314268c",
+   "groesse": 15081632
+  },
+  "pakete/platz-nord9.02dd204c4c199b44.bin": {
+   "sha256": "02dd204c4c199b44f4fe12be95e6712b12f93c0f2af5c067e71bc4a61061b783",
+   "groesse": 3852944
+  },
+  "pakete/post-posthalle-koerper.b21bc4f2f81a0b0e.bin": {
+   "sha256": "b21bc4f2f81a0b0e22123ce9e8b79984543ffe7119ec598b4fb46760f7e15721",
+   "groesse": 235220
+  },
+  "pakete/post-postschalter-klappe.6d90983b3d6ac623.bin": {
+   "sha256": "6d90983b3d6ac623197719d963d8cf48710a24a93725d7e08830251039cb6765",
+   "groesse": 2173
+  },
+  "pakete/post-postschalter-koerper.3d2800480c4e4f54.bin": {
+   "sha256": "3d2800480c4e4f542e2e6a0f83a87d456b9d934626c8c3f1c1cc5b68da1ec73a",
+   "groesse": 42997
+  },
+  "pakete/post-postschalter-schieber.18d916d59a5e6c70.bin": {
+   "sha256": "18d916d59a5e6c707348cfc65e73ce64625f84c39815b997a0bd4eb85a132996",
+   "groesse": 1979
+  },
+  "pakete/post-roehre-rueckhol-buechse.cabd80c890f5125e.bin": {
+   "sha256": "cabd80c890f5125ef82bd1a59cb2bd01b4a2c735b2ed71824d9b4ce744a5f28b",
+   "groesse": 122728
+  },
+  "pakete/post-roehre-rueckhol-koerper.e07444bf9ca62b47.bin": {
+   "sha256": "e07444bf9ca62b47c8a0d7225e7b822eb6a3815015fbdc84737093cfedadffb7",
+   "groesse": 120734
+  },
+  "pakete/post-roehre-rueckhol-luefter.83333669abf3bade.bin": {
+   "sha256": "83333669abf3bade938ce9fb3ba99f52142eafe5bf96100873a3beaa65678a56",
+   "groesse": 2374
+  },
+  "pakete/post-roehre-rueckhol-luke.4412127facba8d89.bin": {
+   "sha256": "4412127facba8d898582d0257fafe2b318ac8097b116ca14146015ce3db12b9b",
+   "groesse": 19439
+  },
+  "pakete/post-roehre-rueckhol-taster.3d28e8547a6343e1.bin": {
+   "sha256": "3d28e8547a6343e16de33668587ab47458a2facae445b7e2db777f34b21a7c5e",
+   "groesse": 2043
+  },
+  "pakete/post-roehre-rueckhol-tuer.5993a7230097fe63.bin": {
+   "sha256": "5993a7230097fe63f9486fe279c26c023ad2e98bbc185e7d8fc62ed6201335a9",
+   "groesse": 12733
+  },
+  "pakete/post-roehre-versand-buechse.9f0ae0afa28b2348.bin": {
+   "sha256": "9f0ae0afa28b234850913f17dc702cd4607ecd81a3e2a8a6c99f38d48ae87c9c",
+   "groesse": 122788
+  },
+  "pakete/post-roehre-versand-koerper.6ffbba7b5109b8d7.bin": {
+   "sha256": "6ffbba7b5109b8d7a5aaac88a9706f337896e11d0c78d8efec9bb1826ea45183",
+   "groesse": 117920
+  },
+  "pakete/post-roehre-versand-luefter.d7ffd8e466685f98.bin": {
+   "sha256": "d7ffd8e466685f989d423d1dfe6073425dd768c7e89a0c40d9f3f8ecee028305",
+   "groesse": 2364
+  },
+  "pakete/post-roehre-versand-luke.61c7426be5713582.bin": {
+   "sha256": "61c7426be57135824ceae99cf80a6e8d426460935ea6b4696c7058c5dcc9295e",
+   "groesse": 19445
+  },
+  "pakete/post-roehre-versand-taster.c5c3db69a227fe03.bin": {
+   "sha256": "c5c3db69a227fe03d0d6232e1d1f39eb8a4948203e916ccbb5a16157676a4ced",
+   "groesse": 2049
+  },
+  "pakete/post-roehre-versand-tuer.fadb093f182ffe41.bin": {
+   "sha256": "fadb093f182ffe41c85af8f41959da8ba84bdc42840ce2871b98b214ac2c9936",
+   "groesse": 12722
+  },
+  "pakete/post-versteck-buechse.b7817c8d3a42ea5a.bin": {
+   "sha256": "b7817c8d3a42ea5a4f83f25678c661b543965bcbf5b7a2a6c491b1447fa2032b",
+   "groesse": 36894
+  },
+  "pakete/post-versteck-fels-koerper.5dddefb35071680c.bin": {
+   "sha256": "5dddefb35071680c4d0b765c4af8a8e084a33eceb07b1edaeadf8140a44d5f4c",
+   "groesse": 804181
+  },
+  "pakete/post-versteck-klappe.499d8187b2899f90.bin": {
+   "sha256": "499d8187b2899f90d37fad72f791fb870ffa2d66673a0d3a97e630c30106fae8",
+   "groesse": 579
+  },
+  "pakete/post-versteck-koerper.bdec18084e33289b.bin": {
+   "sha256": "bdec18084e33289b69c73efefea0e05eeaee1c0c19dd7166dd05db3f5409126a",
+   "groesse": 385315
+  },
+  "pakete/post-versteck-kopf.3254d1b5ff16d908.bin": {
+   "sha256": "3254d1b5ff16d9088fc7c15262e006a0491a9eedd52ceaa964a755eff605c02f",
+   "groesse": 29550
+  },
+  "pakete/post-versteck-schieber.f8cacb071f71ef60.bin": {
+   "sha256": "f8cacb071f71ef60877d37b3602fb14cda128e5760f5e77fb55f0526059e7b7f",
+   "groesse": 332
+  },
+  "pakete/post-versteck-tuer.fd0df3cc6035ae5f.bin": {
+   "sha256": "fd0df3cc6035ae5fde5aefe08ceff56ad5c2a4b47ab4e44d75693d320735ce6e",
+   "groesse": 2976
+  },
+  "pakete/post-versteck-ware.7df51a41c53751a5.bin": {
+   "sha256": "7df51a41c53751a5c2a86c61dca6a89910710bca96668bc6eb51b3b20a48b535",
+   "groesse": 1779
+  },
+  "pakete/waffe-ak47.6bbb272db2dfd320.bin": {
+   "sha256": "6bbb272db2dfd320b78712c587d82e7b98fed97d4c053dbd63e8630ee30aca7a",
+   "groesse": 6763357
+  },
+  "pakete/waffe-doppelflinte.03bfc7b845fa12be.bin": {
+   "sha256": "03bfc7b845fa12beafebf8763cf02bd227a642c025220e0790db11d1a3466d8a",
+   "groesse": 6234283
+  },
+  "pakete/waffe-granate.5d5acacc20a1e496.bin": {
+   "sha256": "5d5acacc20a1e4961103dd682ba1c06b47a07210f8db5667ba770c7898981bc9",
+   "groesse": 33500
+  },
+  "pakete/waffe-magnum.746cf92edb289317.bin": {
+   "sha256": "746cf92edb289317900cdf4b32c9600670233bdd01a0b4f10020ef5a1b46d7cd",
+   "groesse": 6228964
+  },
+  "pakete/waffe-messer.8636342bc635e933.bin": {
+   "sha256": "8636342bc635e93329b00f33fd5c45aade87a622d3bfff899610cb653cdd1bbe",
+   "groesse": 275241
+  },
+  "pakete/waffe-mp.ab857286186d65ce.bin": {
+   "sha256": "ab857286186d65cee8475c65fdbbb10e7faa1ee0ac6655527e2f1e2cc5007183",
+   "groesse": 3353646
+  },
+  "pakete/waffe-pistole.657fa3cf60013eb8.bin": {
+   "sha256": "657fa3cf60013eb8e8c1cdebe0456b548f80e5b34c4c8ad1fac4e787a1963323",
+   "groesse": 2620096
+  },
+  "pakete/waffe-praezision.add463b71c6d15e8.bin": {
+   "sha256": "add463b71c6d15e8e790a85ed3ba272edfc446e3c09f034ad15bccbf6a8cc8ef",
+   "groesse": 3316376
+  },
+  "pakete/waffe-schrotflinte.6894f2bf27613365.bin": {
+   "sha256": "6894f2bf27613365a943fded595ecbf54d018d0a2d4b93ae666454d5b4dd0c98",
+   "groesse": 2657728
+  },
+  "pakete/waffe-sten.feb7d0647f38ac7c.bin": {
+   "sha256": "feb7d0647f38ac7c83f57d147724569d53abb81a3ce8c782daa63565e09aeb85",
+   "groesse": 4890714
+  },
+  "pakete/waffe-sturmgewehr.9010349cf7bbd0b7.bin": {
+   "sha256": "9010349cf7bbd0b72ab32fdfc5eb362a2bca327fbb5b71a2186a1cef6904580f",
+   "groesse": 4172686
+  },
+  "pkg-5273ffb9686b9045/.htaccess": {
+   "sha256": "3d0d6c409945eabfdbf091f176c17e1bff10169c8594fab39e99d2727449f2c7",
+   "groesse": 381
+  },
+  "pkg-5273ffb9686b9045/snippets/spiel-033d5755b78f795e/inline0.js": {
+   "sha256": "d57ff040491e846b9aa4bd199e84aa8e6ca3abc405029b824f389a89e930165f",
+   "groesse": 1826
+  },
+  "pkg-5273ffb9686b9045/spiel.js": {
+   "sha256": "014f910e8f42ed6c42a54dc5e9bea7bbde2fbecc8fc04c9154c6ec70d2ec3828",
+   "groesse": 127192
+  },
+  "pkg-5273ffb9686b9045/spiel_bg.wasm": {
+   "sha256": "f63428ab6cf9cb504950d601adceb9c085d70b203f206cd0edfa5e78a613695d",
+   "groesse": 16761915
+  },
+  "shootergame-starter.exe": {
+   "sha256": "20ad792c70a50744705679e94b023e91692d167a1250c37f7534fb25ddc1b613",
+   "groesse": 875008
+  },
+  "testdaten/lauf-ganz.kern": {
+   "sha256": "b6b0ec1cb9d2d551dac8a0050d4173f7577be11d09d7b46f532e35af7bfcf50e",
+   "groesse": 493732
+  }
+ }
+}
